@@ -1,5 +1,10 @@
-# What's this?
-This is an OpenSource project for [ServerJars](https://serverjars.com/) that will be in charge of building **every single jar** available in our site.
+# ServerJars Builder
+
+## Download Minecraft server JARs
+
+**ServerJars downloads are available on [Songoda Reborn](https://songoda-reborn.com/serverjars).** The download catalog is active: browse Minecraft server software and available builds, or go straight to [Paper server JAR downloads](https://songoda-reborn.com/serverjars/paper).
+
+This repository contains the original open-source ServerJars build system. If you only need a server JAR, use the download catalog above; you do not need to build this project.
 
 # How does it work?!?
 Magic ✨...<br/>
